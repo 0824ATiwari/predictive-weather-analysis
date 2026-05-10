@@ -1,16 +1,7 @@
-<<<<<<< HEAD
 streamlit
 pandas
 numpy
 plotly
 requests
 scikit-learn
-=======
-streamlit
-pandas
-numpy
-plotly
-requests
-scikit-learn
->>>>>>> 1705a5753d4a54998400d708b9621dcf468be941
 matplotlib
