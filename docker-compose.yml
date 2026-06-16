@@ -1,0 +1,10 @@
+services:
+  dashboard:
+    build: .
+    image: predictive-weather-analysis
+    ports:
+      - "8501:8501"
+    environment:
+      # Optional: enables the live weather tab. Leave unset to use bundled CSVs.
+      - OPENWEATHER_API_KEY=${OPENWEATHER_API_KEY:-}
+    restart: unless-stopped
